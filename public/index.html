@@ -15,6 +15,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/styles.css" />
+<link rel="icon" type="image/x-icon" href="calico-favicon.ico">
   </head>
   <body>
     <header class="site-header site-header--home">
@@ -56,11 +57,22 @@
             </div>
           </div>
           <div class="hero-media">
-            <img
-              class="hero-image"
-              src="images/hero-weekly-plan-optimized.jpeg"
-              alt="A business owner at her desk with a laptop and an open planner"
-            />
+            
+<img
+  class="hero-image"
+  src="images/hero-weekly-plan-optimized.jpeg"
+  srcset="
+    images/hero-weekly-plan-480.jpg 480w,
+    images/hero-weekly-plan-800.jpg 800w,
+    images/hero-weekly-plan-optimized.jpeg 1200w
+  "
+  sizes="(max-width: 768px) 100vw, 50vw"
+  width="1200"
+  height="900"
+  fetchpriority="high"
+  alt="A business owner at her desk with a laptop and an open planner"
+/>
+
           </div>
         </div>
       </section>
@@ -88,10 +100,19 @@
 
           <div class="feature-row">
             <div class="feature-media">
-              <img
-                src="images/feature-goal-builder-optimized.jpg"
-                alt="Growth charts on a laptop and phone beside a cup of tea"
-              />
+              
+<img
+  src="images/feature-goal-builder-optimized.jpg"
+  srcset="
+    images/feature-goal-builder-480.jpg 480w,
+    images/feature-goal-builder-optimized.jpg 800w
+  "
+  sizes="(max-width: 768px) 100vw, 50vw"
+  width="800"
+  height="600"
+  loading="lazy"
+  alt="Growth charts on a laptop and phone beside a cup of tea"
+/>
             </div>
             <div>
               <h3>Goal builder</h3>
@@ -106,11 +127,19 @@
           </div>
 
           <div class="feature-row feature-row--reverse">
-            <div class="feature-media">
-              <img
-                src="images/feature-growth-plan-optimized.jpeg"
-                alt="An open planner showing the weeks ahead"
-              />
+            <div class="feature-media">       
+<img
+  src="images/feature-growth-plan-optimized.jpeg"
+  srcset="
+    images/feature-growth-plan-480.jpg 480w,
+    images/feature-growth-plan-optimized.jpeg 800w
+  "
+  sizes="(max-width: 768px) 100vw, 50vw"
+  width="800"
+  height="600"
+  loading="lazy"
+  alt="An open planner showing a weekly schedule"
+/>
             </div>
             <div>
               <h3>Rapid growth plans</h3>
@@ -124,11 +153,20 @@
           </div>
 
           <div class="feature-row">
-            <div class="feature-media">
-              <img
-                src="images/feature-growth-plan-optimized.jpeg"
-                alt="Checking a phone over coffee on a Monday morning"
-              />
+            <div class="feature-media">           
+<img
+  src="images/feature-monday-checkin-optimized.jpg"
+  srcset="
+    images/feature-monday-checkin-480.jpg 480w,
+    images/feature-monday-checkin-800.jpg 800w,
+    images/feature-monday-checkin-optimized.jpg 1200w
+  "
+  sizes="(max-width: 768px) 100vw, 50vw"
+  width="1200"
+  height="900"
+  loading="lazy"
+  alt="Checking a phone over coffee on a Monday morning"
+/>
             </div>
             <div>
               <h3>Monday check-ins</h3>
@@ -157,7 +195,7 @@
           <div class="playbook-grid">
             <article class="card">
               <img
-                src="images/playbook-reviews.jpg"
+                src="images/playbook-reviews-optimized.jpg"
                 alt="A customer typing a review on their phone"
               />
               <div class="card-body">
@@ -171,7 +209,7 @@
             </article>
             <article class="card">
               <img
-                src="images/playbook-referrals.jpg"
+                src="images/playbook-referrals-optimized.jpg"
                 alt="A group class stretching together in a yoga studio"
               />
               <div class="card-body">
@@ -185,7 +223,7 @@
             </article>
             <article class="card">
               <img
-                src="images/playbook-rebooking.jpg"
+                src="images/playbook-rebooking-optimized.jpg"
                 alt="A customer at the front desk booking her next visit"
               />
               <div class="card-body">
@@ -205,7 +243,7 @@
         <div class="container">
           <div class="cta-band">
             <img
-              src="images/team-workshop.jpg"
+              src="images/team-workshop-optimized.jpg"
               alt="The Calico Media team planning around a whiteboard"
             />
             <div class="cta-body">
