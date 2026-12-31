@@ -748,6 +748,22 @@ img {
   text-decoration: none;
 }
 
+.site-header--home .container {
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
+.site-header--home .nav-links {
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.site-header--home .nav-links a {
+  padding: 8px;
+}
+
 .site-footer a:hover {
   color: var(--white);
 }
@@ -764,6 +780,20 @@ img {
 }
 
 @media (max-width: 768px) {
+  .hero-inner {
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .hero-media {
+    width: 100%;
+    max-width: 600px;
+    order: -1;
+  }
+
+  .hero-text {
+    width: 100%;
+  }
   h1 {
     font-size: 40px;
   }
@@ -805,7 +835,8 @@ img {
     font-size: 34px;
   }
 
-  .card-grid {
+  .card-grid,
+  .playbook-grid {
     grid-template-columns: 1fr;
   }
 
